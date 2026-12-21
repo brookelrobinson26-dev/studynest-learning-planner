@@ -1,0 +1,7 @@
+build/
+*.exe
+*.o
+studynest
+studynest_tests
+study_tasks.txt
+*.tmp
