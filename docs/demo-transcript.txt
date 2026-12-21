@@ -1,0 +1,167 @@
+Welcome to StudyNest. Plan lessons and projects offline.
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 1
+Task title: Fractions practice
+Subject: Mathematics
+Due date (YYYY-MM-DD): 2026-12-21
+Estimated minutes: 30
+[Saved] Task #1 added successfully.
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 2
+Task title: Build a solar system model
+Subject: Science
+Due date (YYYY-MM-DD): 2026-12-23
+Number of sessions: 3
+Minutes per session: 40
+[Saved] Task #2 added successfully.
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 3
+
+LEARNING PLAN (pending tasks first, by due date)
+--------------------------------------------------
+[TODO] #1 Fractions practice (LESSON)
+       Mathematics | Due 2026-12-21 | 30 min
+[TODO] #2 Build a solar system model (PROJECT)
+       Science | Due 2026-12-23 | 120 min
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 5
+
+PROGRESS SUMMARY
+--------------------------------------------------
+ Total tasks:      2
+ Completed:        0
+ Remaining:        2
+ Pending time:     150 min
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 4
+Task ID to complete: 1
+[Saved] Task marked complete.
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 5
+
+PROGRESS SUMMARY
+--------------------------------------------------
+ Total tasks:      2
+ Completed:        1
+ Remaining:        1
+ Pending time:     120 min
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 4
+Task ID to complete: 999
+[Error] Task ID not found.
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 0
+Goodbye! Your changes are saved.
+Welcome to StudyNest. Plan lessons and projects offline.
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 3
+
+LEARNING PLAN (pending tasks first, by due date)
+--------------------------------------------------
+[TODO] #2 Build a solar system model (PROJECT)
+       Science | Due 2026-12-23 | 120 min
+[DONE] #1 Fractions practice (LESSON)
+       Mathematics | Due 2026-12-21 | 30 min
+
+==================================================
+ STUDYNEST  |  YOUR LEARNING PLAN
+==================================================
+ 1  Add lesson
+ 2  Add project
+ 3  View learning plan
+ 4  Mark task complete
+ 5  View progress summary
+ 0  Save and exit
+--------------------------------------------------
+Choose an action: 0
+Goodbye! Your changes are saved.
