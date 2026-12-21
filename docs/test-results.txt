@@ -1,0 +1,30 @@
+PASS: Virtual lesson estimate
+PASS: Virtual project estimate
+PASS: Valid leap date
+PASS: Reject impossible date
+PASS: Reject invalid month
+PASS: Reject zero minutes
+PASS: Reject invalid session count
+PASS: Reject blank title
+PASS: Reject impossible due date
+PASS: Missing file starts empty
+PASS: First task ID
+PASS: Second task ID
+PASS: Pending workload total
+PASS: Tasks ordered by due date
+PASS: Completion updates progress
+PASS: Completed tasks excluded from workload
+PASS: Reject repeated completion
+PASS: Reject nonexistent ID
+PASS: Records survive reload
+PASS: Completion survives reload
+PASS: Derived type and behavior survive reload
+PASS: Quoted title round trip
+PASS: New ID follows persisted IDs
+PASS: Reject malformed database
+PASS: Reject duplicate persisted ID
+PASS: Report file write failure
+PASS: Failed save rolls back in-memory task
+
+27 unit tests passed.
+Interactive integration test: add lesson, add project, list, summary, complete, invalid ID, and restart: PASS
